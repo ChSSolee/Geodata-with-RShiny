@@ -1,0 +1,18 @@
+.RData
+.Rhistory
+(8주차)shiny를 활용한 웹앱 개발.html
+(8주차)shiny를 활용한 웹앱 개발_files/
+*.zip
+*.md
+*.gz
+.ipynb_checkpoints
+01_code/
+02_raw_data/
+03_integrated/
+04_pre_process/
+05_geocoding/
+06_geodataframe/
+07_map/
+08_chart/
+09/
+10/

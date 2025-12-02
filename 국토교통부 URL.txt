@@ -1,0 +1,3 @@
+%2Bcn9rw%2FlGxu%2F0wJDFFD4weYYvWPMiQuoBlillCf5H%2Fq64%2B7d4wexYt7ik7uIhWiKBHNfr5cDEGNwl41mOvoraw%3D%3D
+
+http://openapi.molit.go.kr:8081/OpenAPI_ToolInstallPackage/service/rest/RTMSOBJSvc/getRTMSDataSvcAptTrade
